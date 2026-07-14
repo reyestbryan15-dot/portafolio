@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+/* Aquí definimos tu Tema Morado personalizado usando el nuevo formato CSS-First de Tailwind v4 */
+@theme {
+  --color-purpleTheme-bg: #1e1b4b;
+  --color-purpleTheme-card: #312e81;
+  --color-purpleTheme-text: #f5f3ff;
+  --color-purpleTheme-textMuted: #c7d2fe;
+  --color-purpleTheme-primary: #a78bfa;
+  --color-purpleTheme-primaryHover: #c084fc;
+  --color-purpleTheme-accent: #f43f5e;
+  --color-purpleTheme-border: #4338ca;
+}
+
+body {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
